@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pong Game with Exit Button</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>Pong Game</h1>
+  
+  <div id="controls">
+    <label for="modeSelect">Select Game Mode:</label>
+    <select id="modeSelect">
+      <option value="computer" selected>Single Player (Vs Computer)</option>
+      <option value="twoplayer">Two Players</option>
+    </select>
+
+    <button id="startButton">Start Game</button>
+    <button id="stopButton" disabled>Stop Game</button>
+    <button id="restartButton" disabled>Restart Game</button>
+    <button id="exitButton" disabled>Exit Game</button>
+  </div>
+  
+  <div id="scoreBoard">
+    <span id="leftPlayerScore">0</span> : <span id="rightPlayerScore">0</span>
+  </div>
+  <div id="timer">Time: 60</div>
+
+  <div id="gameBoard">
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
